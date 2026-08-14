@@ -1,0 +1,3 @@
+config load D:/AI/diansai_f407xh/diansai/diansai.ioc
+project generate
+exit

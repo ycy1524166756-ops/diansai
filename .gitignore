@@ -1,0 +1,38 @@
+# Keil / MDK build outputs
+MDK-ARM/diansai/
+MDK-ARM/*.log
+MDK-ARM/*.lst
+MDK-ARM/*.bak
+MDK-ARM/*.uvgui.*
+MDK-ARM/*.uvguix.*
+
+# Generic build artifacts
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.html
+
+# Unused STM32Cube package extras. The Keil project only includes
+# Drivers/CMSIS/Device/ST/STM32F4xx/Include and Drivers/CMSIS/Include.
+Drivers/CMSIS/Core/
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/DAP/
+Drivers/CMSIS/Documentation/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
